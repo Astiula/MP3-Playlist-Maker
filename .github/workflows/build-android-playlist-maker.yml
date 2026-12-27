@@ -2,7 +2,7 @@ name: Build MP3 Playlist Maker Android
 
 on:
   push:
-    branches: [android-playlist-maker]
+    branches: [main]
     paths:
       - "android-playlist-maker/**"
       - ".github/workflows/build-android-playlist-maker.yml"
